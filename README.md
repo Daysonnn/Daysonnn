@@ -1,3 +1,3 @@
-![Ashot · Daysonnn](./ashot.svg)
+[![Ashot · Daysonnn](./ashot.svg)](https://dayson.lol/)
 
-[Telegram](https://t.me/dayyson) · [Email](mailto:ashotmirzoyan08@gmail.com)
+[Website](https://dayson.lol/) · [Telegram](https://t.me/dayyson) · [Email](mailto:ashotmirzoyan08@gmail.com)
