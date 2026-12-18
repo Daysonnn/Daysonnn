@@ -1,19 +1,31 @@
-name: Update profile uptime
+name: Update profile stats
 on:
   schedule:
     - cron: '17 21 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/uptime.py'
+      - '.github/test_uptime.py'
+      - '.github/workflows/uptime.yml'
 permissions:
   contents: write
 concurrency: profile-uptime
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - name: Calculate age
+        with:
+          ref: main
+      - name: Test profile updater
+        run: python3 -m unittest discover -s .github -p 'test_*.py' -v
+      - name: Calculate age and public GitHub stats
         env:
           BIRTH_DATE: ${{ secrets.BIRTH_DATE }}
+          GITHUB_TOKEN: ${{ github.token }}
         run: python3 .github/uptime.py
       - name: Save updated profile
         run: |
@@ -21,5 +33,5 @@ jobs:
           if git diff --cached --quiet; then exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Update profile uptime"
-          git push
+          git commit -m "Refresh profile counters"
+          git push origin HEAD:main
