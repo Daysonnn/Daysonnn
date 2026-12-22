@@ -195,7 +195,7 @@
 <path d="M565.4 91 H1147.1" stroke="#687485" stroke-width="2.4" stroke-linecap="round" stroke-dasharray=".1 11"/>
 <text x="506" y="121" fill="#647182" font-size="21" text-anchor="start" font-weight="400">·</text>
 <text x="528" y="121" fill="#bab4ff" font-size="21" text-anchor="start" font-weight="400">Uptime</text>
-<text id="uptime" x="1248" y="121" fill="#e4ecfa" font-size="21" text-anchor="end" font-weight="400">18 years, 7 months, 28 days</text>
+<text id="uptime" x="1248" y="121" fill="#e4ecfa" font-size="21" text-anchor="end" font-weight="400">18 years, 7 months, 29 days</text>
 <path id="leader-uptime" d="M616.2 118 H893.1" stroke="#687485" stroke-width="2.4" stroke-linecap="round" stroke-dasharray=".1 11"/>
 <text x="506" y="148" fill="#647182" font-size="21" text-anchor="start" font-weight="400">·</text>
 <text x="528" y="148" fill="#bab4ff" font-size="21" text-anchor="start" font-weight="400">Host</text>
